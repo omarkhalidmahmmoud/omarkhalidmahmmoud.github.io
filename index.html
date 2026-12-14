@@ -228,6 +228,8 @@ html[lang=ar] .meta{letter-spacing:0;text-transform:none}
 .spec div:hover{background:var(--card2)}
 .spec div span:first-child{color:var(--mu)}
 .spec div span:last-child{color:var(--tx);font-family:var(--mono);font-size:.78rem;direction:ltr}
+.spec div a{color:var(--ac2);font-family:var(--mono);font-size:.78rem;direction:ltr;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.spec div a:hover{color:var(--ac);border-bottom-color:currentColor}
 .gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:26px}
 .shot{position:relative;border:1px solid var(--bd);border-radius:12px;overflow:hidden;cursor:zoom-in;
   background:var(--card2);transform-style:preserve-3d;
@@ -462,7 +464,7 @@ html[dir=rtl] #drawer nav a:hover{transform:translateX(-3px)}
 <div class="wrap">
   <div class="stats rv">
     <div class="stat"><b>93.2%</b><span data-i="s1"></span></div>
-    <div class="stat"><b data-n="139" data-suf="/139">139/139</b><span data-i="s2"></span></div>
+    <div class="stat"><b data-n="259" data-suf="/259">259/259</b><span data-i="s2"></span></div>
     <div class="stat"><b data-n="93" data-suf="%">93%</b><span data-i="s3"></span></div>
     <div class="stat"><b data-n="60" data-pre="-" data-suf="%">-60%</b><span data-i="s4"></span></div>
   </div>
@@ -496,12 +498,12 @@ html[dir=rtl] #drawer nav a:hover{transform:translateX(-3px)}
       </div>
       <div class="spec rv" data-d="2">
         <div><span data-i="sp1"></span><span>HESN.exe</span></div>
-        <div><span data-i="sp2"></span><span>139 / 139</span></div>
+        <div><span data-i="sp2"></span><span>259 / 259</span></div>
         <div><span>Stack</span><span>FastAPI + SQLite</span></div>
         <div><span data-i="sp3"></span><span>SQLite WAL</span></div>
         <div><span data-i="sp4"></span><span>AR / EN</span></div>
         <div><span data-i="sp5"></span><span>offline 100%</span></div>
-        <div><span data-i="rel"></span><span>v2.2.1</span></div>
+        <div><span data-i="rel"></span><a href="https://github.com/omarkhalidmahmmoud/HESN-Releases/releases/latest" target="_blank" rel="noopener">releases/latest</a></div>
       </div>
     </div>
 
@@ -632,7 +634,7 @@ s1:"YOLOv8n precision and recall across 4,128 leaf images",s2:"Automated tests i
 s3:"NTI 540-hour Digital Twin program, distinction",s4:"Weekly reporting time at MHI",
 hesn:"Offline-first Windows desktop app used daily at an automotive service center. Runs as a standalone executable with no server or internet.",
 dl_hesn:"Windows installer",h1:"Vehicle check-in and repair orders.",h2:"Parts inventory, invoicing and technician commissions.",h3:"Cash management, packaged with PyInstaller.",
-sp1:"Package",sp2:"Tests",sp3:"Storage",sp4:"Language",sp5:"Operation",rel:"Release",
+sp1:"Package",sp2:"Tests",sp3:"Storage",sp4:"Language",sp5:"Operation",rel:"Latest release",
 g1:"Login portal",g2:"Vehicle check-in",g3:"Repair invoice",g4:"Treasury & multi-safes",g5:"Shifts & Z-Report",g6:"Parts inventory",g7:"HR & payroll",g8:"Customer portal",
 p1t:"Tomato Leaf Disease Detection",p1d:"Computer vision, personal research project.",p1a:"Trained YOLOv8n on 4,128 annotated images and exported it to ONNX.",p1b:"Built a FastAPI inference service around the ONNX model for easy deployment.",
 p2t:"Credit Hour Academic Management System",p2d:"Graduation project, grade Excellent.",p2a:"Course registration, prerequisite checks and credit hour tracking.",p2b:"GPA calculation. Graded Excellent.",
@@ -657,7 +659,7 @@ s1:"دقة واستدعاء YOLOv8n على 4,128 صورة ورق شجر",s2:"ا�
 s3:"برنامج NTI للتوأم الرقمي 540 ساعة، بامتياز",s4:"تقليل وقت التقارير الأسبوعية في MHI",
 hesn:"برنامج ويندوز مكتبي بيشتغل أوفلاين وبيستخدموه يومياً في مركز خدمة سيارات. ملف تنفيذي مستقل من غير سيرفر أو إنترنت.",
 dl_hesn:"مثبّت ويندوز",h1:"استلام السيارات وأوامر الإصلاح.",h2:"مخزون قطع الغيار، الفواتير، وعمولات الفنيين.",h3:"إدارة النقدية، ومتغلّف بـ PyInstaller.",
-sp1:"الحزمة",sp2:"الاختبارات",sp3:"التخزين",sp4:"اللغة",sp5:"التشغيل",rel:"الإصدار",
+sp1:"الحزمة",sp2:"الاختبارات",sp3:"التخزين",sp4:"اللغة",sp5:"التشغيل",rel:"أحدث إصدار",
 g1:"شاشة الدخول",g2:"استلام السيارة",g3:"فاتورة الإصلاح",g4:"الخزينة والخزائن",g5:"الورديات وتقرير Z",g6:"مخزون قطع الغيار",g7:"الموارد البشرية والرواتب",g8:"بوابة العميل",
 p1t:"كشف أمراض أوراق الطماطم",p1d:"رؤية حاسوبية، مشروع بحثي شخصي.",p1a:"دربت YOLOv8n على 4,128 صورة مُعلّمة وصدّرته لـ ONNX.",p1b:"بنيت خدمة FastAPI حوالين النموذج لسهولة النشر.",
 p2t:"نظام إدارة أكاديمية بالساعات المعتمدة",p2d:"مشروع التخرج، تقدير ممتاز.",p2a:"تسجيل المقررات، فحص المتطلبات السابقة، متابعة الساعات المعتمدة.",p2b:"حساب المعدل. تقدير ممتاز.",
@@ -782,7 +784,7 @@ typeLoop();
 
 /* ---------- hero badge ---------- */
 setTimeout(()=>{
-  const n=$("#badgeN"); const target=139;
+  const n=$("#badgeN"); const target=259;
   if(reduce){n.textContent=target; $("#badgeBar").style.width="100%"; return;}
   let t0=null;
   function f(t){ if(!t0)t0=t; const k=Math.min(1,(t-t0)/1500); n.textContent=Math.round(target*(1-Math.pow(1-k,3)));
